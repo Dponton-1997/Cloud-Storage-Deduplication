@@ -1,0 +1,23 @@
+credentials.json
+google_token.json
+*.csv
+.venv/
+__pycache__/
+.env
+
+# Private execution artifacts
+*.json
+*.sha256
+*.log
+*.bak
+
+# Development checkpoints
+*_before_*.py
+*_checkpoint_*.py
+*_draft.py
+*_reviewed.py
+
+# Additional credential protection
+.env.*
+*.pem
+*.key
